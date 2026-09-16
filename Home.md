@@ -6,7 +6,7 @@
 
 ## 快速开始
 
-从 [最新 Release](https://github.com/omeyang/cloacina/releases/latest) 下载对应架构的二进制，按 [[安装与升级]] 校验后放入 `PATH`。
+从 [最新 Release](https://github.com/omeyang/Cloacina/releases/latest) 下载对应架构的二进制，按 [[安装与升级]] 校验后放入 `PATH`。
 
 ```sh
 cloacina -an                 # 预览全部清理项，不修改数据
@@ -30,4 +30,4 @@ cloacina --containers        # 只处理容器和镜像
 
 **Cloacina** 是与排水、净化相关的古罗马女神，守护罗马的 Cloaca Maxima。借用这一典故，为 Linux 清走积存的文件、缓存和容器资源。[典故来源：Platner & Ashby《古罗马地形辞典》](https://penelope.uchicago.edu/Thayer/E/Gazetteer/Places/Europe/Italy/Lazio/Roma/Rome/_Texts/PLATOP%2A/Sacrum_Cloacinae.html)
 
-项目与命令从 v0.2.0 起统一命名为 `cloacina`，前身为 `cleanup`。采用 [MIT 许可证](https://github.com/omeyang/cloacina/blob/main/LICENSE)。
+项目名为 **Cloacina**，命令为 `cloacina`；前身为 `cleanup`，从 v0.2.0 起使用新命令。采用 [MIT 许可证](https://github.com/omeyang/Cloacina/blob/main/LICENSE)。

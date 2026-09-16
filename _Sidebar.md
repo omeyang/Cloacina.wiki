@@ -8,4 +8,4 @@
 
 ---
 
-[下载](https://github.com/omeyang/cloacina/releases/latest) · [源码](https://github.com/omeyang/cloacina) · [Actions](https://github.com/omeyang/cloacina/actions)
+[下载](https://github.com/omeyang/Cloacina/releases/latest) · [源码](https://github.com/omeyang/Cloacina) · [Actions](https://github.com/omeyang/Cloacina/actions)
